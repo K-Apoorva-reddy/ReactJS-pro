@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>restaurent-website</title>
+  </head>
+  <body>
+    <!-- <div id="ordersSection">
+  <h2>Orders</h2>
+  <ul id="ordersList"> -->
+    <!-- <li>Order 1</li>
+    <li>Order 2</li> -->
+  <!-- </ul> -->
+  <!-- <button id="addOrder">+</button> -->
+<!-- </div>  -->
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  
+
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+  const addButton = document.getElementById("addOrder");
+  const ordersList = document.getElementById("ordersList");
+
+  addButton.addEventListener("click", function() {
+    const orderCount = ordersList.children.length + 1;
+    const newOrder = document.createElement("li");
+    newOrder.textContent = "Order " + orderCount;
+    ordersList.appendChild(newOrder);
+  });
+});
+
+  let cartCount = 0;
+
+  function addToCart() {
+    cartCount++;
+    document.getElementById("cart-count").innerText = cartCount;
+  }
+
+</script>
+
+  </body>
+</html>
