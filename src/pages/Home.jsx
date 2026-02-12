@@ -7,7 +7,7 @@ function Home() {
     <div className="home-hero">
       {/* Center Content */}
       <div className="hero-content">
-        <h1 className="restaurant-name">So & So Restaurant 🍔</h1>
+        <h1 className="restaurant-name">Famous Restaurant 🍔</h1>
 
         <p className="food-quote">
           “Good food is the foundation of genuine happiness.”
